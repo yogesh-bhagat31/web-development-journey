@@ -5,3 +5,31 @@ ol {
 }
 
 /* Write your CSS below, don't change the rules above. */
+
+/* Placing h1 and h2 at the centre of the page*/
+
+
+/* Giving red colour to the p tag */
+p{
+  color:red
+}
+
+/* Giving a font size of 20px to the list one element  */
+.note{
+  font: size 20px;
+}
+
+/* Giving green colour to second list item */
+#id-selector-demo{
+  color:green
+}
+
+
+.note[value = "4"]{
+  color:blue
+}
+
+
+*{
+  text-align:center
+}
